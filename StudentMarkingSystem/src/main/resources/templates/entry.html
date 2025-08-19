@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+    <head>
+        <meta charset="UTF-8">
+        <title>Student Entry Page</title>
+    </head>
+
+    <body>
+        <form method="get" action="/result">
+            <label for="rollNumber">Enter the roll number:</label><br>
+            <input type="number" id="rollNumber" name="rollNumber"><br>
+            <input type="submit" value="Submit">
+        </form>
+
+        <h1>Marksheet Result</h1>
+        <p>Student Name: <span th:text="${studentName}"></span></p>
+        <p>Grade:        <span th:text="${grade}"></span></p>
+        <p>Section:      <span th:text="${section}"></span></p>
+        <p>Total Marks:  <span th:text="${totalMarks}"></span></p>
+        <p>GPA:          <span th:text="${gpa}"></span></p>
+    </body>
+</html>
